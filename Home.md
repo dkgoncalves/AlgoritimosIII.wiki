@@ -1,0 +1,12 @@
+# Social Media
+
+## Integrantes
+
+* Derik Gonçalves
+* Grégory Moraes
+* Igor Silva
+* Sérgio
+
+## Objetivo
+
+O objetivo é desenvolver uma espécie de rede social para fotos de viagens.
